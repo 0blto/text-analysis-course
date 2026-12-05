@@ -1,0 +1,29 @@
+[project]
+name = "text-analysis"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "gensim>=4.4",
+    "ipykernel>=6.29",
+    "matplotlib>=3.9",
+    "nbconvert>=7.16",
+    "nltk>=3.9",
+    "notebook>=7",
+    "pandas>=2.2",
+    "pymorphy3>=2.0.6",
+    "pymorphy3-dicts-ru",
+    "ru-core-news-sm",
+    "scikit-learn>=1.5",
+    "spacy>=3.8,<3.9",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "core"
+module-root = ""
+
+[tool.uv.sources]
+ru-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl" }
